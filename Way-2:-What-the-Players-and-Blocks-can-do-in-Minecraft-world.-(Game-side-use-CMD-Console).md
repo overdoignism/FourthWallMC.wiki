@@ -4,7 +4,7 @@
 This stage is what Players and Blocks can do in Minecraft world.
 
 ## First  
-We need setup first, go to setup > Management tab, set who has privilege. 
+We need setup first, go to setup > Management tab, set who has privilege. Use ; to separate.
 
 ## How to  
 In game, player use /w to himself, and use command prefix.
@@ -29,11 +29,16 @@ In default, CMD flood way mode is MC←CMD. It's mean all of CMD output will be 
 use whisper or broadcast. If change to MC→CMD, it's will be reverse, all MCS console output  
 will be input to CMD Console.
 
-1. In this mode, you can filter message by setup > Management tab > MC→CMD filter.  
-2. CMD return is no longer available.
+1. In MC→CMD mode, you can filter message by setup > Management tab > MC→CMD filter.  
+2. CMD return is no longer available. Only Apostrophe(') work. (See way 3)
 
+## About Command Block
+Command Block is workable with 4WMC, but need EssentialsX plugin. The plugin make Command Block  
+message on console, so 4WMC can see.  
+1. In privilege setting, you need to put Command Block with coordinate, like Command Block at 13,75,-8 .  
+(Watch console message and copy it.)  
+2. Command Block whisper is '/w Command Block' , do not include coordinate.
 
-## Return value list  
 **OK** - It's mean It has been executed.  
 **BAD** - The password or format or command is incorrect.  
 **ON** - The MCS is on, all thing normal. Return by info1.  
