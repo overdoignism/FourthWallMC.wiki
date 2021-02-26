@@ -9,8 +9,8 @@ Thanks for using FourthWallMC (Abbreviated below 4WMC). As the name, like the 4t
 
 ## Before Start
 
-We have some sample script wrote in PowerShell, You need open the right to access.
-Please download the FirstTime.bat and run it with admin privileges, you should get "CurrentUser RemoteSigned".
+We have some sample script wrote in PowerShell, if you need actual use it, need the right to access.
+Please download the 'FirstTime.bat' and run it with admin privileges, you should get "CurrentUser RemoteSigned".
 
 If you have any doubts, please refer to: **[Link](https://stackoverflow.com/questions/10635/why-are-my-powershell-scripts-not-running)**
 
@@ -38,4 +38,6 @@ PASS - Tell the scheduled task canceled at this time.
 4. **CMD Back mode.** When MC←CMD, using say or whisper. Explained later.
 
 ## [The window of wall 1: Remote control interface.](https://github.com/overdoignism/FourthWallMC/wiki/The-window-of-wall-1:-Remote-control-interface.) 
+(Link)  
+## [The window of wall 2: Player control in game.](https://github.com/overdoignism/FourthWallMC/wiki/The-window-of-wall-1:-Remote-control-interface.) 
 (Link)
