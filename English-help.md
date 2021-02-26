@@ -37,7 +37,8 @@ PASS - Tell the scheduled task canceled at this time.
 3. **CMD flood way mode.** There are 2 way, MC→CMD or MC←CMD. Explained later.
 4. **CMD Back mode.** When MC←CMD, using say or whisper. Explained later.
 
-## [The window of wall 1: Remote control interface.](https://github.com/overdoignism/FourthWallMC/wiki/The-window-of-wall-1:-Remote-control-interface.) 
-(Link)  
-## [The window of wall 2: Player control in game.](https://github.com/overdoignism/FourthWallMC/wiki/The-window-of-wall-1:-Remote-control-interface.) 
-(Link)
+## The window of wall - Ways to in and out Minecraft world.
+
+## [Way 1: Remote control interface.](https://github.com/overdoignism/FourthWallMC/wiki/The-window-of-wall-1:-Remote-control-interface.) 
+  
+## [Way 2: Player control in game.](https://github.com/overdoignism/FourthWallMC/wiki/The-window-of-wall-1:-Remote-control-interface.) 
