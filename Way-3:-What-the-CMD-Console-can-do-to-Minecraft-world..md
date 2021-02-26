@@ -30,7 +30,7 @@ How to:
 
 **/w yourID #PowerShell -file MakeBridge.ps1 -x -16 -y 73 -z -199 -toward E -length 100 -MakeTunnel YES**
 
-Replace to your setting, that's all. You should see a bridge is creating.
+  Replace to your setting, that's all. You should see a bridge is creating.
 
 For further information, or you want edit it, you may open the ps1 file with any text editor (like Notepad).  
 BTW, you can use any type programming language to do the same things.
