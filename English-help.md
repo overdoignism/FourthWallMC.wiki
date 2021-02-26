@@ -7,6 +7,13 @@ Thanks for using FourthWallMC (Abbreviated below 4WMC). As the name, like the 4t
 4WMC redirected the stdout, so everyone can write some simple script/code to interactive with Minecraft via 4WMC.  
 ( C/C++, Java, Python, Perl, .NET framework(C#/VB.NET/PowerShell), even VB script...)
 
+## Before Start
+
+We have some sample script wrote in PowerShell, You need open the right to access.
+Please download the FirstTime.bat and run it with admin privileges, you should get "CurrentUser RemoteSigned".
+
+If you have any doubts, please refer to: **[Link](https://stackoverflow.com/questions/10635/why-are-my-powershell-scripts-not-running)**
+
 ## Begin to use
 
 1. You need a workable Minecraft server (Abbreviated below MCS) first, 4WMC is NOT a one-click software or lazy tool. 
@@ -17,13 +24,6 @@ For example, assume it's your MCS launch command:  Java(A) -Xmx1024M -Xms1024M(B
 Use Browse button to find (A) and (D), fill (B) into JVM launch parameter, fill (E) into MC server launch parameter. (C) is unneeded.
 
 4. After save, you can try start the MC server. That's all beginning.
-
-## Before Start
-
-We have some sample script wrote in PowerShell, You need open the right to access.
-Please download the FirstTime.bat and run it with admin privileges, you should get "CurrentUser RemoteSigned".
-
-If you have any doubts, please refer to: [Link](https://stackoverflow.com/questions/10635/why-are-my-powershell-scripts-not-running)
 
 ## Status
 
