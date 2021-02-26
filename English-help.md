@@ -39,6 +39,6 @@ PASS - Tell the scheduled task canceled at this time.
 
 ## The window of wall - Ways to in and out Minecraft world.
 
-## [Way 1: Remote control interface.](https://github.com/overdoignism/FourthWallMC/wiki/Way-1:-Remote-Control-interface.) 
+## [Way 1: Remote Control interface.](https://github.com/overdoignism/FourthWallMC/wiki/Way-1:-Remote-Control-interface.) 
   
 ## [Way 2: What the Players and Blocks can do in Minecraft world.](https://github.com/overdoignism/FourthWallMC/wiki/Way-2:-What-the-Players-and-Blocks-can-do-in-Minecraft-world.-(Game-side-use-CMD-Console)) 
