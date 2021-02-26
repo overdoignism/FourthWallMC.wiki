@@ -53,4 +53,7 @@ BTW, you can use any type programming language to do the same things.
 3. You may sending non-Latin text via PowerShell, just save ps1 in BOM UTF-8 format.  
 But only the OS supported language can work correctly. (Limited by console stdout.)  
 
+## Note
+Because the communication has no encrypted, we recommend do not use it over internet.  
+(Use it in local, trusted LAN, or use a VPN)
 
