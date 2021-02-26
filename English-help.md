@@ -41,4 +41,4 @@ PASS - Tell the scheduled task canceled at this time.
 
 ## [Way 1: Remote control interface.](https://github.com/overdoignism/FourthWallMC/wiki/Way-1:-Remote-Control-interface.) 
   
-## [Way 2: Player control in game.](https://github.com/overdoignism/FourthWallMC/wiki/The-window-of-wall-1:-Remote-control-interface.) 
+## [Way 2: Way 2: What the Players and Blocks can do in Minecraft world.](https://github.com/overdoignism/FourthWallMC/wiki/Way-2:-What-the-Players-and-Blocks-can-do-in-Minecraft-world.-(Game-side-use-CMD-Console)) 
