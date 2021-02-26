@@ -41,7 +41,9 @@ We have a PowerShell script named "BackupServeSample.ps1", It do that things:
 3. Shutdown MCS and wait.  
 4. Start Backup and wait.  
 5. Restart MCS.  
-For further information, you can open the ps1 file with any text editor (like Notepad).  
+6. If anytime received a PASS message, the task will discontinue.
+
+For further information, or you want edit it, you may open the ps1 file with any text editor (like Notepad).  
 BTW, you can use any type programming language to do the same things.
 
 #### Note:  
