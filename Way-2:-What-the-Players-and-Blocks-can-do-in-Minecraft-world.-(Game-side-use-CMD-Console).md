@@ -24,7 +24,7 @@ Example 3. **/w IamPlayer -1**  It will change 4WMC server statue into PASS mode
 ***0** - Set CMD return default to whisper with sender.  
 ***1** - Set CMD return default to broadcast in MCS.  
 
-## OK, What is CMD flood way?
+## What is CMD flood way?
 In default, CMD flood way mode is MC←CMD. It's mean all of CMD output will be input to MCS,  
 use whisper or broadcast. If change to MC→CMD, it's will be reverse, all MCS console output  
 will be input to CMD Console.
@@ -39,14 +39,13 @@ message output on console, so 4WMC can see.
 (Watch console message and copy it.)  
 2. Command Block whisper is '/w Command Block' , do not include coordinate.  
 
-If there is no message come out MCS console form Command Block, try this command:  
+If there is no message come out MCS console form Command Block, try this command:
+
   /gamerule commandBlockOutput true  
   /gamerule sendCommandFeedback true  
 
-## Application example: 
+## So, What can we do?
+There is nobody want to show dir command in Minecraft console, Some useful script or program code is needed.  
+In next stage, we will show you a sample. 
 
-
-## Note
-Because the communication has no encrypted, we recommend do not use it over internet.  
-(Use it in local, trusted LAN, or use a VPN)
 
