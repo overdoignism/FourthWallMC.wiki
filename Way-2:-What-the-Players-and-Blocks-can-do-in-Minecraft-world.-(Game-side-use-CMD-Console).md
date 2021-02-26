@@ -30,7 +30,7 @@ use whisper or broadcast. If change to MC→CMD, it's will be reverse, all MCS c
 will be input to CMD Console.
 
 1. In MC→CMD mode, you can filter message by setup > Management tab > MC→CMD filter.  
-2. CMD return is no longer available. Only Apostrophe(') work. (See way 3)
+2. CMD return is no longer available. Only Apostrophe(') work. (**[See next stage.](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)**)
 
 ## About Command Block
 Command Block is workable with 4WMC, but need EssentialsX plugin. The plugin make Command Block  
@@ -44,8 +44,9 @@ If there is no message come out MCS console form Command Block, try this command
   /gamerule commandBlockOutput true  
   /gamerule sendCommandFeedback true  
 
-## So, What can we do?
+## So, what can we do?
 There is nobody want to show dir command in Minecraft console, Some useful script or program code is needed.  
-In next stage, we will show you a sample. 
+In next stage, **[we will show you a sample in next stage. ](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)**
+
 
 
