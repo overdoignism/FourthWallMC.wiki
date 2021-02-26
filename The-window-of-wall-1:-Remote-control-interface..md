@@ -5,7 +5,7 @@
 ## The format  
 **_password,type,content_**  
 1. password: The password which you set in setup tab 2.  
-2. type: '**cm**' mean command ([See list.](https://github.com/overdoignism/FourthWallMC/wiki/The-Remote-Control-Command-List-and-return-vaule.)). '**in**' mean MCS console command, '**sy**' mean say in MCS (Ignore PASS state).  
+2. type: '**cm**' mean command (See below). '**in**' mean MCS console command, '**sy**' mean say in MCS (Ignore PASS state).  
 3. content: the content.
 
 Example 1. **pass123,cm,start**  It's use a password 'pass123', and use command 'start'.  
@@ -31,9 +31,24 @@ Example 3. **5678,sy,Everyone hello**  It' use a password '5678', and say 'hello
 **NOT-OFF** - This operation need when MCS is Off.  
 **PASS** - Tell you should pass this task.  
 **BUSY** - Server is busy, please hold on.  
-**NEED SETUP** - Launch fail, please setup first.  
+**NEED-SETUP** - Launch fail, please setup first.  
 **ERROR** - Something error.  
 
-## Application example
-We have a PowerShell script named "BackupServeSample.ps1", 
+## Application example: BackupServerSample.ps1
+We have a PowerShell script named "BackupServeSample.ps1", It do that things:  
+1. Test MCS state. If MCS is off, just backup.  
+2. Broadcast in MCS 4 times, we will shutdown.  
+3. Shutdown MCS and wait.  
+4. Start Backup and wait.  
+5. Restart MCS.  
+For further information, you can open the ps1 file with any text editor (like Notepad).  
+BTW, you can use any type programming language to do the same things.
+
+#### Note:  
+1. Keep "ConnectServer.ps1" with "BackupServeSample.ps1" in same folder.  
+2. ps1 file won't be launch with double click. The simple way is use command "powershell -file what.ps1".  
+ (You may write a bat file)  
+3. You may sending non-Latin text via PowerShell, just save ps1 in BOM UTF-8 format.  
+But only the OS supported language can work correctly. (Limited by console stdout.)  
+
 
