@@ -30,14 +30,13 @@ How to:
 
 **/w yourID #PowerShell -file MakeBridge.ps1 -x -16 -y 73 -z -199 -toward E -length 100 -MakeTunnel YES**
 
-  Replace to your setting, that's all. You should see a bridge is creating.
+&nbsp;&nbsp;Replace to your setting, that's all. You should see a bridge is creating.
 
 For further information, or you want edit it, you may open the ps1 file with any text editor (like Notepad).  
 BTW, you can use any type programming language to do the same things.
 
 #### Note:  
 1. It's using the setblock command, so you can't build in air. You need block adjacent.
-2. ps1 file won't be launch with double click. The simple way is use command "powershell -file what.ps1".  
- (You may write into a bat file.)  
+2. The simple way is use command "powershell -file what.ps1". (You may write into a bat file.)  
 3. You may sending non-Latin text via PowerShell, just save ps1 in BOM UTF-8 format.  
 But only the OS supported language can work correctly. (Limited by console stdout.)  
