@@ -12,6 +12,9 @@ Example 1. **pass123,cm,start**  It's use a password 'pass123', and use command 
 Example 2. **theword,in,w user01 nice!**  It' use a password 'theword', and execute command 'w user01 nice!' in MCS.  
 Example 3. **5678,sy,Everyone hello**  It' use a password '5678', and say 'hello' to every one.  
 
+## Settings  
+There are 2 simple settings, Port and Password, in setup > Management setting tab.
+
 ## Command list  
 **start** - Start MCS.  
 **backup** - Backup MCS. It's need MCS stopped.  
