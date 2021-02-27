@@ -35,7 +35,6 @@ setup > Management tab > CMD side... 請勾起來。
 順便一提，你也可以用任何程式語言來做到同樣的事情。
 
 #### 附註:  
-1. 這使用的是 setblock 指令，所以不能憑空製造，要依憑其他磚塊。
-2. 最簡單的方法是用 bat 批次檔來呼叫，內容像這樣: 'powershell -file what.ps1'  
-3. 你可以送入非拉丁語系文字，只要將 ps1 存成 BOM UTF-8 格式。  
+1. 最簡單的方法是用 bat 批次檔來呼叫，內容像這樣: 'powershell -file what.ps1'  
+2. 你可以送入非拉丁語系文字，只要將 ps1 存成 BOM UTF-8 格式。  
 但只有作業系統原生指定的語言能正常工作。 (這是控制台 stdout 的限制)  
