@@ -3,7 +3,7 @@
 CMD Console can injection MCS command.  
 setup > Management tab > CMD side... check it.
 
-Than, any line form CMD console with prefix ' become server command. 
+Than, any text line form CMD console with prefix ' (Apostrophe, U+0027) will become server command. 
 
 ## Command list  
 **'xxxx..** - Send xxxx.. command to MCS.  
