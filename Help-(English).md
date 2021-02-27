@@ -1,6 +1,7 @@
 # Help 
 
-Thanks for using FourthWallMC (Abbreviated below 4WMC). As the name, like the 4th wall, but it has window.
+Thanks for using FourthWallMC (Abbreviated below 4WMC), it's a Minecraft Server wrapper, not plugin/mod/crack.  
+As the name, like the 4th wall, but it has window.
 
 ## About  
 
@@ -28,7 +29,7 @@ Please reserve 300MB RAM above for 4WMC.
 
 1. You need a workable Minecraft server (Abbreviated below MCS) first, 4WMC is NOT a one-click software or lazy tool. 
 2. Copy the executable files into a folder where you want place. (Make a sub folder under server folder is recommended.)
-3. Run, and click setup. Fill the setting in first tab.  
+3. Run, and click Help & About, Check Agree, than click setup. Fill the setting in first tab.  
 For example, assume it's your MCS launch command:  Java(A) -Xmx1024M -Xms1024M(B) -jar(C) server.jar(D) nogui(E)  
 Use Browse button to find (A) and (D), fill (B) into JVM launch parameter, fill (E) into MC server launch parameter. (C) is unneeded.  
 (BTW, Because 4WMC replaced the original Console, so 'nogui' should not use until everything is OK.)  
