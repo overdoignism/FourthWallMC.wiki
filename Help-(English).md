@@ -4,7 +4,7 @@ Thanks for using FourthWallMC (Abbreviated below 4WMC). As the name, like the 4t
 
 ## About  
 
-It's an open source software, licensed with LGPL V3. Developed by [**overdoimgism Lab.**](https://overdoingism.blogspot.com/p/blog-page.html)  
+It's an open source software, licensed with LGPL V3. Developed by [**overdoingism Lab.**](https://overdoingism.blogspot.com/p/blog-page.html)  
 English is not my native language, if something wrong, sorry for that.
 
 ## Concept
@@ -32,7 +32,7 @@ Please reserve 300MB RAM above for 4WMC.
 For example, assume it's your MCS launch command:  Java(A) -Xmx1024M -Xms1024M(B) -jar(C) server.jar(D) nogui(E)  
 Use Browse button to find (A) and (D), fill (B) into JVM launch parameter, fill (E) into MC server launch parameter. (C) is unneeded.  
 (BTW, Because 4WMC replaced the original Console, so 'nogui' should not use until everything is OK.)  
-4. After save, you can try start the MC server. That's all beginning.
+4. After save, you can try start the MCS. That's all beginning.
 
 ## Status  
 
@@ -66,4 +66,5 @@ Until now I only got 3 diamonds in my MC life.
 
 ## Report problem
 
-You may send an e-mail to [me](overdoingism@gmail.com).  
+If it has bug, You may send an e-mail to [me](overdoingism@gmail.com).  
+(But don't ask any 'how to' , please.)
