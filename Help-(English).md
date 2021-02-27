@@ -5,7 +5,7 @@ Thanks for using FourthWallMC (Abbreviated below 4WMC). As the name, like the 4t
 ## About  
 
 It's an open source software, licensed with LGPL V3. Developed by [**overdoimgism Lab.**](https://overdoingism.blogspot.com/p/blog-page.html)  
-(English is not my native language, if something wrong, sorry for that.)
+English is not my native language, if something wrong, sorry for that.
 
 ## Concept
 
@@ -63,3 +63,7 @@ The window of wall - Ways to in and out Minecraft world.
 thanks to google, and sorry for that.
 5. The fully test is not done (when I wrote), but I really need take a rest and go back my MC world.  
 Until now I only got 3 diamonds in my MC life.  
+
+## Report problem
+
+You may send an e-mail to [My email](overdoingism@gmail.com).  
