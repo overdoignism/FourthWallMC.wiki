@@ -16,7 +16,7 @@ If you have any doubts, please refer to: **[Link](https://stackoverflow.com/ques
 
 ## Basic system requirements
 
-Windows 7 or higher, with .NET framework 4.6 installed.  
+Windows 7 x64 or higher, with .NET framework 4.6 installed.  
 Please reserve 300MB RAM above for 4WMC.
 
 ## Begin to use
@@ -47,3 +47,11 @@ The window of wall - Ways to in and out Minecraft world.
 ### [Way 1: Remote Control interface.](https://github.com/overdoignism/FourthWallMC/wiki/Way-1:-Remote-Control-interface.)  
 ### [Way 2: What the Players and Blocks can do in Minecraft world.](https://github.com/overdoignism/FourthWallMC/wiki/Way-2:-What-the-Players-and-Blocks-can-do-in-Minecraft-world.-(Game-side-use-CMD-Console))  
 ### [Way 3: What the CMD Console can do to Minecraft world. (Following the previous stage)](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)  
+### [Way 4: Use Serial port.](https://github.com/overdoignism/FourthWallMC/wiki/Way-4:-Use-Serial-port.)
+
+## Others and trivia
+
+1. setup > Backup tab, so simple, you're on your own please.
+2. Put a font file called 'FontToLoad.otf' with 4WMC, it will be load to console font. Recommend use monotype font.
+3. Maybe some function will be add-on in the future, like MCS fail alert, more auto functions etc.  
+4. The fully test is not done, but I really need take a rest and go back my MC world.  Until now I only got 3 diamonds in my MC life.  
