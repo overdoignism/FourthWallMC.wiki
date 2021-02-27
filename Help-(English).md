@@ -54,4 +54,5 @@ The window of wall - Ways to in and out Minecraft world.
 1. setup > Backup tab, so simple, you're on your own please.
 2. Put a font file called 'FontToLoad.otf' with 4WMC, it will be load to console font. Recommend use monotype font.
 3. Maybe some function will be add-on in the future, like MCS fail alert, more auto functions etc.  
-4. The fully test is not done, but I really need take a rest and go back my MC world.  Until now I only got 3 diamonds in my MC life.  
+4. The fully test is not done, but I really need take a rest and go back my MC world.  
+Until now I only got 3 diamonds in my MC life.  
