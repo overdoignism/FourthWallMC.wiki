@@ -2,6 +2,11 @@
 
 Thanks for using FourthWallMC (Abbreviated below 4WMC). As the name, like the 4th wall, but it has window.
 
+## About  
+
+It's an open source software, licensed with LGPL V3. Developed by [**overdoimgism Lab.**](https://overdoingism.blogspot.com/p/blog-page.html)  
+(English is not my native language, if something wrong, sorry for that.)
+
 ## Concept
 
 4WMC redirected the stdout, so everyone can write some simple script/code to interactive with Minecraft via 4WMC.  
@@ -39,7 +44,7 @@ ON, OFF, ERROR - ON mean connectable.
 BUSY - MCS busy, or manually busy.  
 PASS - Tell the scheduled task canceled at this time.  
 3. **CMD flood way mode.** There are 2 way, MC→CMD or MC←CMD. Explained later.
-4. **CMD Back mode.** When MC←CMD, using say or whisper. Explained later.
+4. **CMD Back mode.** When MC←CMD, using MCS command say or whisper. Explained later.
 
 ## How to use
 
@@ -54,5 +59,5 @@ The window of wall - Ways to in and out Minecraft world.
 1. setup > Backup tab, so simple, you're on your own please.
 2. Put a font file called 'FontToLoad.otf' with 4WMC, it will be load to console font. Recommend use monotype font.
 3. Maybe some function will be add-on in the future, like MCS fail alert, more auto functions etc.  
-4. The fully test is not done, but I really need take a rest and go back my MC world.  
+4. The fully test is not done (when I wrote), but I really need take a rest and go back my MC world.  
 Until now I only got 3 diamonds in my MC life.  
