@@ -3,9 +3,10 @@
 Thanks for using FourthWallMC (Abbreviated below 4WMC), it's a Minecraft Server wrapper, not plugin/mod/crack.  
 As the name, like the 4th wall, but it has window.
 
-## About  
+## About and claim  
 
 It's an open source software, licensed with LGPL V3. Developed by [**overdoingism Lab.**](https://overdoingism.blogspot.com/p/blog-page.html)  
+Author HAS NO ANY RESPONSIBILITY AND WARRANTY for your using result.  
 English is not my native language, if something wrong, sorry for that.
 
 ## Concept
