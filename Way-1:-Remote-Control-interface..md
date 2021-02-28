@@ -24,6 +24,8 @@ There are 2 simple settings, Port and Password, in setup > Management setting ta
 **+1** - Set CMD flood way mode to MC→CMD.  
 ***0** - Set CMD Back mode to 'whisper'.  
 ***1** - Set CMD Back mode to 'say'.  
+**/0** - Set Burst mode to disable.  
+**/1** - Set Burst mode to enable.  
 
 ## Return value list  
 **OK** - It's mean It has been executed.  
