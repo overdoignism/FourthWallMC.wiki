@@ -14,6 +14,8 @@ Than, any text line form CMD console with prefix ' (Apostrophe, U+0027) will bec
 **'-2** - Set Server into BUSY mode.  
 '*0 - Set CMD return default to whisper with sender.  
 '*1 - Set CMD return default to broadcast in MCS.  
+**'/0** - Set Burst mode to disable.  
+**'/1** - Set Burst mode to enable.  
 
 ## Application example: MakeBridege.ps1
 We have a PowerShell script named "MakeBridege.ps1".
