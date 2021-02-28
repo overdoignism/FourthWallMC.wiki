@@ -22,7 +22,9 @@ We have a PowerShell script named "MakeBridege.ps1".
 
 It do that things:  
 1. Create a bridge in game world.  
-2. You can choose the direction, length, and make as tunnel.
+2. You can choose the direction, length, and make as tunnel.  
+3. Into Burst mode before start, and use MCS command 'gamerule sendCommandFeedback false'   
+to avoid annoying message. 
 
 How to:
 1. Check the ID has privilege, CMD side checkbox is checked.
