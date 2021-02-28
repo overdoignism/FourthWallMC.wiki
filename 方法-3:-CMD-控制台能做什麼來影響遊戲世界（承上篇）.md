@@ -14,12 +14,16 @@ setup > Management tab > CMD side... 請勾起來。
 **'-2** - 設置 Server 為 BUSY 模式。  
 '*0 - 設置 CMD 回傳結果預設 whisper 給發送者。  
 '*1 - 設置 CMD 回傳結果預設在 MCS 廣播。  
+**'/0** - 設置 Burst 模式為 關閉。  
+**'/1** - 設置 Burst 模式為 啟用。 
 
-## 應用範例: MakeBridege.ps1 
-我們有一個叫做 "MakeBridege.ps1" 的 PowerShell 腳本，他能做到這些事:  
+## 應用範例: MakeBridge.ps1 
+我們有一個叫做 "MakeBridge.ps1" 的 PowerShell 腳本，他能做到這些事:  
 
 1. 在遊戲世界內建一座橋。  
 2. 你可以指定位置，方向，長度，以及是否進行隧道開鑿。
+3. 在建造前進入 Burst 模式，並使用 MCS 指令 gamerule sendCommandFeedback false 來減少干擾訊息。  
+完成後恢復。
 
 如何做: 
 1. 檢查 ID 有在 privilege 列表上， CMD side... 已勾選。  
