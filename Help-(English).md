@@ -46,7 +46,8 @@ ON, OFF, ERROR - ON mean connectable.
 BUSY - MCS busy, or manually busy.  
 PASS - Tell the scheduled task canceled at this time.  
 3. **CMD flood way mode.** There are 2 way, MC→CMD or MC←CMD. Explained later.
-4. **CMD Back mode.** When MC←CMD, using MCS command say or whisper. Explained later.
+4. **CMD Back mode.** When MC←CMD, using MCS command say or whisper. Explained later.  
+5. **Burst mode.** It will cancel to show up messages, creating speed will be significantly increased.
 
 ## How to use
 
