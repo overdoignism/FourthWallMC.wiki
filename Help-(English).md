@@ -38,7 +38,7 @@ Use Browse button to find (A) and (D), fill (B) into JVM launch parameter, fill 
 
 ## Status  
 
-4WMC has 4 class status. They are:
+4WMC has 5 class status. They are:
 
 1. **MCS status.** They were **ON, BUSY, OFF**. Not difficult to understand.
 2. **Remote Control Server (RCS) status**. They were **ON, OFF, ERROR, BUSY, PASS**  
