@@ -3,19 +3,20 @@
 CMD 控制台也可以注入 MCS 指令。
 setup > Management tab > CMD side... 請勾起來。
 
-這樣任何從 CMD 控制台來的文字，行首有 ' (Apostrophe, U+0027) 都會變成命令。
+這樣任何從 CMD 控制台來的文字，行首有 ~ (Tilde，波浪符， U+007E) 都會變成命令。
 
 ## 命令列表  
-**'xxxx..** - 送 xxxx.. 命令到 MCS。  
-**'+0** - 設置 CMD flood way 模式為 MC←CMD.  
-**'+1** - 設置 CMD flood way 模式為 MC→CMD.  
-**'-0** - 設置 Server 為 normal 模式。  
-**'-1** - 設置 Server 為 PASS 模式。  
-**'-2** - 設置 Server 為 BUSY 模式。  
-'*0 - 設置 CMD 回傳結果預設 whisper 給發送者。  
-'*1 - 設置 CMD 回傳結果預設在 MCS 廣播。  
-**'/0** - 設置 Burst 模式為 關閉。  
-**'/1** - 設置 Burst 模式為 啟用。 
+**~xxxx..** - 送 xxxx.. 命令到 MCS。  
+**~+0** - 設置 CMD flood way 模式為 不使用。  
+**~+1** - 設置 CMD flood way 模式為 MC←CMD。  
+**~+2** - 設置 CMD flood way 模式為 MC→CMD。  
+**~-0** - 設置 Server 為 normal 模式。  
+**~-1** - 設置 Server 為 PASS 模式。  
+**~-2** - 設置 Server 為 BUSY 模式。  
+**&#126;&#42;0** - 設置 CMD 回傳結果預設 whisper 給發送者。  
+**&#126;&#42;1** - 設置 CMD 回傳結果預設在 MCS 廣播。  
+**~/0** - 設置 Burst 模式為 關閉。  
+**~/1** - 設置 Burst 模式為 啟用。 
 
 ## 應用範例: MakeBridge.ps1 
 我們有一個叫做 "MakeBridge.ps1" 的 PowerShell 腳本，他能做到這些事:  
