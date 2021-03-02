@@ -16,7 +16,7 @@ Example 3. **/w IamPlayer -1**  It will change 4WMC server statue into PASS mode
 ## Command list  
 **#** - Send message to CMD console, and change return default to whisper with sender.  
 **$** - Send message to CMD console, and change return default to broadcast in MCS.  
-**+0** - Set CMD flood way mode to none. 
+**+0** - Set CMD flood way mode to none.  
 **+1** - Set CMD flood way mode to MC←CMD.  
 **+2** - Set CMD flood way mode to MC→CMD.  
 **-0** - Set Server into normal mode.  
@@ -33,7 +33,7 @@ use whisper or broadcast. If switch to MC→CMD, it's will be reverse, all MCS c
 will be input to CMD Console. Default is none.
 
 1. In MC→CMD mode, you can filter message by setup > Management tab > MC→CMD filter.  
-2. CMD return is no longer available. Only Tilde(~) prefix work. (**[See next stage.](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)**)
+2. CMD all return is no longer available. Only Tilde(~) prefix work. (**[See next stage.](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)**)
 
 ## About Command Block
 Command Block is workable with 4WMC, but need EssentialsX plugin. The plugin make Command Block  
