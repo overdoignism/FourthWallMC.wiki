@@ -23,7 +23,7 @@ Example 3. **/w IamPlayer -1**  It will change 4WMC server statue into PASS mode
 **-1** - Set Server into PASS mode.  
 **-2** - Set Server into BUSY mode.  
 ***0** - Set CMD return default to whisper with sender.  
-***1** - Set CMD return default to broadcast in MCS.
+***1** - Set CMD return default to broadcast in MCS.  
 **/0** - Set Burst mode to disable.  
 **/1** - Set Burst mode to enable.    
 
