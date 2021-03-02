@@ -3,19 +3,20 @@
 CMD Console can injection MCS command.  
 setup > Management tab > CMD side... check it.
 
-Than, any text line form CMD console with prefix ' (Apostrophe, U+0027) will become server command. 
+Than, any text line form CMD console with prefix ~ (Tilde, U+007E) will become server command. 
 
 ## Command list  
-**'xxxx..** - Send xxxx.. command to MCS.  
-**'+0** - Set CMD flood way mode to MC←CMD.  
-**'+1** - Set CMD flood way mode to MC→CMD.  
-**'-0** - Set Server into normal mode.  
-**'-1** - Set Server into PASS mode.  
-**'-2** - Set Server into BUSY mode.  
-'*0 - Set CMD return default to whisper with sender.  
-'*1 - Set CMD return default to broadcast in MCS.  
-**'/0** - Set Burst mode to disable.  
-**'/1** - Set Burst mode to enable.  
+**~xxxx..** - Send xxxx.. command to MCS.  
+**~+0** - Set CMD flood way mode to none.  
+**~+1** - Set CMD flood way mode to MC←CMD.  
+**~+2** - Set CMD flood way mode to MC→CMD.  
+**~-0** - Set Server into normal mode.  
+**~-1** - Set Server into PASS mode.  
+**~-2** - Set Server into BUSY mode.  
+**&#126;&#42;0** - Set CMD return default to whisper with sender.  
+**&#126;&#42;1** - Set CMD return default to broadcast in MCS.  
+**~/0** - Set Burst mode to disable.  
+**~/1** - Set Burst mode to enable.  
 
 ## Application example: MakeBridege.ps1
 We have a PowerShell script named "MakeBridege.ps1".
