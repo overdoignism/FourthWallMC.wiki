@@ -5,7 +5,12 @@
 ## The format  
 **_password,type,content_**  
 1. password: The password which you set in setup tab 2.  
-2. type: '**cm**' mean command (See below). '**in**' mean MCS console command, '**sy**' mean say in MCS (Ignore PASS state).  
+2. type:  
+'**cm**' mean command (See below).  
+'**in**' mean MCS console command.  
+'**sy**' mean say in MCS (Ignore PASS state).  
+'**gt**' mean get ticks of game. (above v0.73).  
+
 3. content: the content.
 
 Example 1. **pass123,cm,start**  It's use a password 'pass123', and use command 'start'.  
@@ -20,14 +25,15 @@ There are 2 simple settings, Port and Password, in setup > Management setting ta
 **backup** - Backup MCS. It's need MCS stopped.  
 **info1** - Get the server state.
 **kill** - Force MCS stop. Don't use it when normal.  
-**+0** - Set CMD flood way mode to MC←CMD.  
-**+1** - Set CMD flood way mode to MC→CMD.  
+**+0** - Set CMD flood way mode to none.  
+**+1** - Set CMD flood way mode to MC←CMD.  
+**+2** - Set CMD flood way mode to MC→CMD.  
 ***0** - Set CMD Back mode to 'whisper'.  
 ***1** - Set CMD Back mode to 'say'.  
 **/0** - Set Burst mode to disable.  
 **/1** - Set Burst mode to enable.  
 
-## Return value list  
+## Common Return value list  
 **OK** - It's mean It has been executed.  
 **BAD** - The password or format or command is incorrect.  
 **ON** - The MCS is on, all thing normal. Return by info1.  
@@ -38,6 +44,14 @@ There are 2 simple settings, Port and Password, in setup > Management setting ta
 **BUSY** - Server is busy, please hold on.  
 **NEED-SETUP** - Launch fail, please setup first.  
 **ERROR** - Something error.  
+
+## Get ticks
+When using gt, the format is "gt,world-name"  
+Because the different server has different behavior, so you need to check the world-name is correct.  
+"overworld", "the_end", "the_nether" are for offical standard server.  
+"world-name", "world-name_nether", "world-name_the_end" are for Spigot or PaperMC server.  
+The return is ticks in string, if you got "-1", mean something incorrect.  
+BTW, the detect method is also different if you installed an EssentialsX Plugin. I make it auto detected.
 
 ## Application example: BackupServerSample.ps1
 We have a PowerShell script named "BackupServeSample.ps1", It do that things:  
