@@ -48,8 +48,8 @@ There are 2 simple settings, Port and Password, in setup > Management setting ta
 ## Get ticks
 When using gt, the format is "gt,world-name"  
 Because the different server has different behavior, so you need to check the world-name is correct.  
-"overworld", "the_end", "the_nether" are for offical standard server.  
-"world-name", "world-name_nether", "world-name_the_end" are for Spigot or PaperMC server.  
+"overworld", "the_end", "the_nether" are for normal case.  
+"world-name", "world-name_nether", "world-name_the_end" are for EssentialsX Pluging server. (execute in is unchange).  
 The return is ticks in string, if you got "-1", mean something incorrect.  
 BTW, the detect method is also different if you installed an EssentialsX Plugin. I make it auto detected.
 
