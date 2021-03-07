@@ -36,11 +36,11 @@ will be input to CMD Console. Default is none.
 2. CMD all return is no longer available. Only Tilde(~) prefix work. (**[See next stage.](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)**)
 
 ## About Command Block
-Command Block is workable with 4WMC, but need EssentialsX plugin. The plugin make Command Block  
-message output on console, so 4WMC can see.  
-1. In privilege setting, you need to put Command Block with coordinate, like Command Block at 13,75,-8 .  
+Command Block is workable with 4WMC, but is better with EssentialsX plugin. The plugin make Command Block  
+message output on console directly, so 4WMC can see.  
+1. In privilege setting, you may check the privilege box, or need to use Command Block with coordinate, e.g. CommandBlock at 13,75,-8 .  
 (Watch console message and copy it.)  
-2. Command Block whisper is '/w Command Block' , do not include coordinate.  
+2. Command Block whisper is '/w CommandBlock' , do not include coordinate.  
 
 If there is no message come out MCS console form Command Block, try this command:
 
