@@ -1,7 +1,7 @@
 
 ## Introduction  
-4WMC has a stdout redirected EXE Console, can be used to interact with MCS.  
-This stage is what Players and Blocks can do in Minecraft world.
+4WMC has a stdout redirected Console, can be used to interact with MCS.  
+This stage is what Players and Command Blocks can do in Minecraft world.
 
 ## First  
 We need setup first, go to setup > Management tab, set who has privilege. Use ; to separate.
@@ -23,7 +23,6 @@ Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;
 Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
 Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
 You may use null string like 0,1,,1 to pass the setting you don't want to change.
-
 
 ## What is EXE flood way?
 If switch to MC←EXE, It's mean all of EXE output will be input to MCS,  
