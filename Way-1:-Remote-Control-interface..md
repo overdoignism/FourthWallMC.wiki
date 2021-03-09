@@ -9,7 +9,7 @@
 '**cm**' mean command (See below).  
 '**in**' mean MCS console command.  
 '**sy**' mean say in MCS (Ignore PASS state).  
-'**ss**' mean Change Server state.  
+'**ss**' mean Change the 4WMC wrapper state.  
 '**gt**' mean get ticks of game. (above v0.73).  
 '**gl**' mean get locate. (above v0.75).  
 '**gb**' mean get locatebiome. (above v0.75). 
@@ -30,13 +30,14 @@ The format looks like this: _**password,cm,start**_
 **info1** - Get the server state.  
 **kill** - Force MCS stop. Don't use it when normal.  
 
-## Server state setting
+## 4WMC Wrapper state setting
 The format looks like this: _**password,ss,0,0,0,1**_  
 Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;  
 *note: If setting to 1 or 2, you can't go back via this command.  
 Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
 Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
 Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
+You may use null string like 0,1,,1 to pass the setting you don't want to change.
 
 ## Common Return value list  
 **OK** - It's mean It has been executed.  
@@ -50,7 +51,7 @@ Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.
 **NEED-SETUP** - Launch fail, please setup first.  
 **ERROR** - Something error. 
 
-## Get xxx command
+## Get world infomation command
 **gt** - Get tickets. Only need the world name.  
 The format looks like this: _**password,gt,overworld**_  
 **gl/gb** - Get locate/locatebiome.  
@@ -59,7 +60,7 @@ Yes, there are 3 parts,
 _"positioned 500 100 500"_ - Position. You may use "as playerID, please refer the Minecraft execute command.  
 _"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave null)  
 _"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
-The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If retuen "-1" or other value means command fault.
+The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If return "-1" or other value means command fault.
 
 ## Application example: BackupServerSample.ps1
 We have a PowerShell script named "BackupServeSample.ps1", It do that things:  
