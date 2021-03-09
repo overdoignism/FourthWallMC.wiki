@@ -55,7 +55,7 @@ You may use null string like 0,1,,1 to pass the setting you don't want to change
 **gt** - Get tickets. Only need the world name.  
 The format looks like this: _**password,gt,overworld**_  
 **gl/gb** - Get locate/locatebiome.  
-The format looks like this: _**password,gb,positioned 500 100 500,the_nether,bastion_remnant**_  
+The format looks like this: _**password,gl,positioned 500 100 500,the_nether,bastion_remnant**_  
 Yes, there are 3 parts,  
 _"positioned 500 100 500"_ - Position. You may use "as playerID, please refer the Minecraft execute command.  
 _"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave null)  
