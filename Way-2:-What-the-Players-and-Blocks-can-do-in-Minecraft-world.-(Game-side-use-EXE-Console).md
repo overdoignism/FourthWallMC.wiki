@@ -17,8 +17,7 @@ Example 3. **/w IamPlayer &#42;1,,,**&nbsp;&nbsp;It will change 4WMC server stat
 **#** - Send message to EXE console, and change return default to whisper with sender.  
 **$** - Send message to EXE console, and change return default to broadcast in MCS.  
 **&#42;0,0,0,0** - 4WMC Wrapper state setting  
-Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;  
-*note: If setting to 1 or 2, you can't go back via this command.  
+Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;    
 Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
 Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
 Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
@@ -46,7 +45,7 @@ If there is no message come out MCS console form Command Block, try this command
 
 ## So, what can we do?
 There is nobody want to show dir command in Minecraft console, Some useful script or program code is needed.  
-In next stage, **[we will show you a sample in next stage. ](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)**
+In next stage, **[we will show you a sample in next stage. ](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-EXE-Console-can-do-to-Minecraft-world.)**
 
 
 
