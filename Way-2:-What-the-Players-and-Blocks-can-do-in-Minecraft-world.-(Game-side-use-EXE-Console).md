@@ -31,7 +31,7 @@ use whisper or broadcast. If switch to MC→EXE, it's will be reverse, all MCS c
 will be input to EXE Console. Default is none.
 
 1. In MC→EXE mode, you can filter message by setup > Management tab > MC→EXE filter.  
-2. EXE all return is no longer available. Only Tilde(~) prefix work. (**[See next stage.](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)**)
+2. EXE all return is no longer available. Only Tilde(~) prefix work. (**[See next stage.](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-EXE-Console-can-do-to-Minecraft-world.)**)
 
 ## About Command Block
 Command Block is workable with 4WMC, but is better with EssentialsX plugin. The plugin make Command Block  
