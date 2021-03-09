@@ -9,7 +9,10 @@
 '**cm**' mean command (See below).  
 '**in**' mean MCS console command.  
 '**sy**' mean say in MCS (Ignore PASS state).  
+'**ss**' mean Change Server state.  
 '**gt**' mean get ticks of game. (above v0.73).  
+'**gl**' mean get locate. (above v0.75).  
+'**gb**' mean get locatebiome. (above v0.75). 
 
 3. content: the content.
 
@@ -21,17 +24,19 @@ Example 3. **5678,sy,Everyone hello**  It' use a password '5678', and say 'hello
 There are 2 simple settings, Port and Password, in setup > Management setting tab.
 
 ## Command list  
+The format looks like this: _**password,cm,start**_  
 **start** - Start MCS.  
 **backup** - Backup MCS. It's need MCS stopped.  
 **info1** - Get the server state.
 **kill** - Force MCS stop. Don't use it when normal.  
-**+0** - Set CMD flood way mode to none.  
-**+1** - Set CMD flood way mode to MC←CMD.  
-**+2** - Set CMD flood way mode to MC→CMD.  
-***0** - Set CMD Back mode to 'whisper'.  
-***1** - Set CMD Back mode to 'say'.  
-**/0** - Set Burst mode to disable.  
-**/1** - Set Burst mode to enable.  
+
+## Server state setting
+The format looks like this: _**password,ss,0,0,0,1**_  
+Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;  
+*note: If setting to 1 or 2, you can't go back via this command.  
+Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
+Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
+Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
 
 ## Common Return value list  
 **OK** - It's mean It has been executed.  
@@ -43,15 +48,18 @@ There are 2 simple settings, Port and Password, in setup > Management setting ta
 **PASS** - Tell you should pass this task.  
 **BUSY** - Server is busy, please hold on.  
 **NEED-SETUP** - Launch fail, please setup first.  
-**ERROR** - Something error.  
+**ERROR** - Something error. 
 
-## Get ticks
-When using gt, the format is "gt,world-name"  
-Because the different server has different behavior, so you need to check the world-name is correct.  
-"overworld", "the_end", "the_nether" are for normal case.  
-"world-name", "world-name_nether", "world-name_the_end" are for EssentialsX Pluging server. (execute in is unchange).  
-The return is ticks in string, if you got "-1", mean something incorrect.  
-BTW, the detect method is also different if you installed an EssentialsX Plugin. I make it auto detected.
+## Get xxx command
+**gt** - Get tickets. Only need the world name.  
+The format looks like this: _**password,gt,overworld**_  
+**gl/gb** - Get locate/locatebiome.  
+The format looks like this: _**password,gb,positioned 500 100 500,the_nether,bastion_remnant**_  
+Yes, there are 3 parts,  
+_"positioned 500 100 500"_ - Position. You may use "as playerID, please refer the Minecraft execute command.  
+_"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave null)  
+_"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
+The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If retuen "-1" or other value means command fault.
 
 ## Application example: BackupServerSample.ps1
 We have a PowerShell script named "BackupServeSample.ps1", It do that things:  
