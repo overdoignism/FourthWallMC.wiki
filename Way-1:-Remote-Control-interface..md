@@ -27,7 +27,7 @@ There are 2 simple settings, Port and Password, in setup > Management setting ta
 The format looks like this: _**password,cm,start**_  
 **start** - Start MCS.  
 **backup** - Backup MCS. It's need MCS stopped.  
-**info1** - Get the server state.
+**info1** - Get the server state.  
 **kill** - Force MCS stop. Don't use it when normal.  
 
 ## Server state setting
