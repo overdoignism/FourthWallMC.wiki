@@ -7,16 +7,28 @@ Than, any text line form CMD console with prefix ~ (Tilde, U+007E) will become s
 
 ## Command list  
 **~xxxx..** - Send xxxx.. command to MCS.  
-**~+0** - Set CMD flood way mode to none.  
-**~+1** - Set CMD flood way mode to MC←CMD.  
-**~+2** - Set CMD flood way mode to MC→CMD.  
-**~-0** - Set Server into normal mode.  
-**~-1** - Set Server into PASS mode.  
-**~-2** - Set Server into BUSY mode.  
-**&#126;&#42;0** - Set CMD return default to whisper with sender.  
-**&#126;&#42;1** - Set CMD return default to broadcast in MCS.  
-**~/0** - Set Burst mode to disable.  
-**~/1** - Set Burst mode to enable.  
+**&#126;+gt(etc.),xxxx..** Get world information command.  
+**&#126;&#42;0,0,0,0** - 4WMC Wrapper state setting  
+Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;    
+Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
+Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
+Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
+You may use null string like 0,1,,1 to pass the setting you don't want to change.  
+
+
+## Get world information command
+In EXE Console, we also can get world information via command,  
+The format is **&#126;+gt,xxxx..** Get world information command.  
+
+**gt** - Get tickets. Only need the world name.  
+The format looks like this: _**&#126;+gt,overworld**_  
+**gl/gb** - Get locate/locatebiome.  
+The format looks like this: _**&#126;+gl,positioned 500 100 500,the_nether,bastion_remnant**_  
+Yes, there are 3 parts,  
+_"positioned 500 100 500"_ - Position. You may use "as playerID, please refer the Minecraft execute command.  
+_"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave null)  
+_"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
+The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If return "-1" or other value means command fault.
 
 ## Application example: MakeBridege.ps1
 We have a PowerShell script named "MakeBridege.ps1".
