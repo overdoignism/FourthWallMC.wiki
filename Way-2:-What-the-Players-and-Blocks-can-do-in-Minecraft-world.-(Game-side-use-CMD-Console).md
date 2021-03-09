@@ -1,6 +1,6 @@
 
 ## Introduction  
-4WMC has a stdout redirected CMD Console, can be used to interact with MCS.  
+4WMC has a stdout redirected EXE Console, can be used to interact with MCS.  
 This stage is what Players and Blocks can do in Minecraft world.
 
 ## First  
@@ -9,14 +9,14 @@ We need setup first, go to setup > Management tab, set who has privilege. Use ; 
 ## How to  
 In game, player use /w to himself, and use command prefix.
 
-Example 1. **/w IamPlayer #dir** It will send 'dir' command to CMD console, and it will return whisper to IamPlayer.  
-Example 2. **/w IamPlayer $something** It will send 'something' to CMD console, and it will return broadcast in MCS.  
-Example 3. **/w IamPlayer *1,,,  It will change 4WMC server statue into PASS mode.  
+Example 1. **/w IamPlayer #dir**&nbsp;&nbsp;It will send 'dir' command to EXE console, and it will return whisper to IamPlayer.  
+Example 2. **/w IamPlayer $something**&nbsp;&nbsp;It will send 'something' to EXE console, and it will return broadcast in MCS.  
+Example 3. **/w IamPlayer &#42;1,,,**&nbsp;&nbsp;It will change 4WMC server statue into PASS mode.  
 
 ## Command list  
-**#** - Send message to CMD console, and change return default to whisper with sender.  
-**$** - Send message to CMD console, and change return default to broadcast in MCS.  
-***0,0,0,0** - 4WMC Wrapper state setting  
+**#** - Send message to EXE console, and change return default to whisper with sender.  
+**$** - Send message to EXE console, and change return default to broadcast in MCS.  
+**&#42;0,0,0,0** - 4WMC Wrapper state setting  
 Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;  
 *note: If setting to 1 or 2, you can't go back via this command.  
 Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
