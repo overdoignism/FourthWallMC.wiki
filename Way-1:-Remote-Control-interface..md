@@ -72,7 +72,17 @@ ex2. password,db,execute at playID run data get block ~ ~ ~
 You need to use complete server command, the de/db is only used for filter the return message.  
 The return value is also complete, you need parse by your method.
 
+## Application example: BackupServerSample.ps1  
+#### We have a PowerShell script named "BackupServeSample.ps1", It do that things:  
+1. Test MCS state. If MCS is off, just backup.  
+2. Broadcast in MCS 4 times, we will shutdown.  
+3. Shutdown MCS and wait.  
+4. Start Backup and wait.  
+5. Restart MCS.  
 
+If anytime received a PASS message, the task will discontinue.  
+For further information, or you want edit it, you may open the ps1 file with any text editor (like Notepad).  
+BTW, you can use any type programming language to do the same things.  
 #### Note:  
 1. Keep "ConnectServer.ps1" with "BackupServeSample.ps1" in same folder.  
 2. ps1 file won't be launch with double click. The simple way is use command "powershell -file what.ps1".  
@@ -80,7 +90,7 @@ The return value is also complete, you need parse by your method.
 3. You may sending non-Latin text via PowerShell, just save ps1 in BOM UTF-8 format.  
 But only the OS supported language can work correctly. (Limited by console stdout.)  
 
-## Note
+## Note  
 Because the communication has no encrypted, we recommend do not use it over internet.  
 (Use it in local, trusted LAN, or use a VPN)
 
