@@ -15,10 +15,9 @@ Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.
 Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
 You may use null string like 0,1,,1 to pass the setting you don't want to change.  
 
-
 ## Get world information command
 In EXE Console, we also can get world information via command,  
-The format is **&#126;+gt,xxxx..** Get world information command.  
+The format is _**&#126;+gt,xxxx..**_ Get world information command.  
 
 **gt** - Get tickets. Only need the world name.  
 The format looks like this: _**&#126;+gt,overworld**_  
@@ -29,6 +28,15 @@ _"positioned 500 100 500"_ - Position. You may use "as playerID, please refer th
 _"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave null)  
 _"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
 The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If return "-1" or other value means command fault.
+
+## Data get command (NBT) (Advanced features)
+**db** - Mean data get block mode.  
+**de** - Mean data get entity mode.  
+The command use as it: _**&#126;+db,xxxx..**_  
+ex1. &#126;+de,data get entity playerID  
+ex2. &#126;+db,execute at playID run data get block ~ ~ ~  
+You need to use complete server command, the de/db is only used for filter the return message.  
+The return value is also complete, you need parse by your method.
 
 ## Application example: MakeBridege.ps1
 We have a PowerShell script named "MakeBridege.ps1".
