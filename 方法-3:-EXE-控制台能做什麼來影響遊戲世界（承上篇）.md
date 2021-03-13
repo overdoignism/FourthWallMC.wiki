@@ -1,8 +1,7 @@
 
 ## 承上一章  
 EXE 控制台也可以注入 MCS 指令。
-setup > Management tab > EXE side... 請勾起來。
-
+setup > Management tab > EXE side... 請勾起來。  
 這樣任何從 EXE 控制台來的文字，行首有 ~ (Tilde，波浪符， U+007E) 都會變成命令。
 
 ## 命令列表  
