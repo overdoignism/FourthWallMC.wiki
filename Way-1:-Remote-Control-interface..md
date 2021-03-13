@@ -12,7 +12,8 @@
 '**ss**' mean Change the 4WMC wrapper state.  
 '**gt**' mean get ticks of game. (above v0.73).  
 '**gl**' mean get locate. (above v0.75).  
-'**gb**' mean get locatebiome. (above v0.75). 
+'**gb**' mean get locatebiome. (above v0.75).  
+'**db/de**' mean data get command (above v0.76).
 
 3. content: the content.
 
@@ -62,17 +63,15 @@ _"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave 
 _"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
 The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If return "-1" or other value means command fault.
 
-## Application example: BackupServerSample.ps1
-We have a PowerShell script named "BackupServeSample.ps1", It do that things:  
-1. Test MCS state. If MCS is off, just backup.  
-2. Broadcast in MCS 4 times, we will shutdown.  
-3. Shutdown MCS and wait.  
-4. Start Backup and wait.  
-5. Restart MCS.  
-6. If anytime received a PASS message, the task will discontinue.
+## Data get command (NBT) (Advanced features)
+**db** - Mean data get block mode.  
+**de** - Mean data get entity mode.  
+The command use as it: **_password,de,server command_**  
+ex1. password,de,data get entity playerID  
+ex2. password,db,execute at playID run data get block ~ ~ ~  
+You need to use complete server command, the de/db is only used for filter the return message.  
+The return value is also complete, you need parse by your method.
 
-For further information, or you want edit it, you may open the ps1 file with any text editor (like Notepad).  
-BTW, you can use any type programming language to do the same things.
 
 #### Note:  
 1. Keep "ConnectServer.ps1" with "BackupServeSample.ps1" in same folder.  
