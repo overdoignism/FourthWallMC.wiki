@@ -1,3 +1,5 @@
+# Notice: This Stage is only available for Spigot / PaperMC or compatible Server.
+There is no method to use those command at game side for Vanilla or Forge server in current.
 
 ## Introduction  
 4WMC has a stdout redirected Console, can be used to interact with MCS.  
