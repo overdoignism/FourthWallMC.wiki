@@ -1,4 +1,4 @@
-# Notice: This Stage is only available for Spigot / PaperMC or compatible Server.
+# Notice: This Stage is only available for Spigot / PaperMC series Server.
 There is no method to use those command at game side for Vanilla or Forge server in current.
 
 ## Introduction  
