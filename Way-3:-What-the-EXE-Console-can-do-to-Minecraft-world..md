@@ -35,19 +35,9 @@ The command use as it:&nbsp;&nbsp; **_~+rr,filter1;filter2;fail filter;command_*
 ex. _rr,following entity;playerID;No entity was found;execute run data get entity playerID get entity playerID_  
 _"following entity"_ filter condition 1,  
 _"playerID"_ and filter condition 2, combine 1 & 2 will get return value. If not use, leave it is OK (use ;;).  
-_"No entity was found"_ fail condition, Return fail immediately. (Return -4)  
+_"No entity was found"_ fail condition (priority), Return fail immediately. (Return -4)  
 _"execute run data get entity playerID get entity playerID"_ the command send to MCS.  
 Error return value: **-1:** Not found. **-4:** Fail immediately **-5:** Command format bad. 
-
-
-## Data get command (NBT) (Advanced features)
-**db** - Mean data get block mode.  
-**de** - Mean data get entity mode.  
-The command use as it: _**&#126;+db,xxxx..**_  
-ex1. &#126;+de,data get entity playerID  
-ex2. &#126;+db,execute at playID run data get block ~ ~ ~  
-You need to use complete server command, the de/db is only used for filter the return message.  
-The return value is also complete, you need parse by your method.
 
 ## Application example: MakeBridege.ps1
 We have a PowerShell script named "MakeBridege.ps1".
