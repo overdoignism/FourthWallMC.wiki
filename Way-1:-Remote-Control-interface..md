@@ -13,7 +13,7 @@
 '**gt**' mean get ticks of game. (above v0.73).  
 '**gl**' mean get locate. (above v0.75).  
 '**gb**' mean get locatebiome. (above v0.75).  
-'**db/de**' mean data get command (above v0.76).
+'**rr**' mean raw read command (above v0.77).
 
 3. content: the content.
 
@@ -63,14 +63,15 @@ _"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave 
 _"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
 The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If return "-1" or other value means command fault.
 
-## Data get command (NBT) (Advanced features)
-**db** - Mean data get block mode.  
-**de** - Mean data get entity mode.  
-The command use as it: **_password,de,server command_**  
-ex1. password,de,data get entity playerID  
-ex2. password,db,execute at playID run data get block ~ ~ ~  
-You need to use complete server command, the de/db is only used for filter the return message.  
-The return value is also complete, you need parse by your method.
+## Raw read command (Advanced features)
+You can send a command to server and set a filter to read back.  
+The command use as it:&nbsp;&nbsp; **_password,rr,filter1;filter2;fail filter,command_**  
+ex. _rr,following entity;playerID;No entity was found;execute run data get entity playerID get entity playerID_  
+_"following entity"_ filter condition 1,  
+_"playerID"_ and filter condition 2, combine 1 & 2 will get return value. If not use, leave it is OK (use ;;).  
+_"No entity was found"_ fail condition, Return fail immediately. (Return -4)  
+_"execute run data get entity playerID get entity playerID"_ the command send to MCS.  
+Error return value: **-1:** Not found. **-2:** Busy **-3:** Pass or error **-4:** Fail immediately **-5:** Command format bad. 
 
 ## Application example: BackupServerSample.ps1  
 #### We have a PowerShell script named "BackupServeSample.ps1", It do that things:  
