@@ -25,14 +25,15 @@ _"the_nether"_ - 世界名。用不到時請留空。 (使用 ,, 來留空)
 _"bastion_remnant"_ - 你尋找的目標。請參閱 Minecraft ID。  
 回傳值像是 "5,~,-26,300" ，代表 "x,y,z,距離"。 如果回傳 "-1" 或其他值代表命令失敗。
 
-## Data get 指令 (NBT) (進階功能)
-**db** - data get block 模式.  
-**de** - data get entity 模式.  
-指令格式: **_&#126;&#42;de,server command_**  
-例1. &#126;&#42;de,data get entity playerID  
-例2. &#126;&#42;db,execute at playID run data get block ~ ~ ~  
-你須要使用完整的MCS伺服器指令，de/db 僅用於過濾回傳值的模式。  
-回傳值也是完整值，你須要用自己的方式來解析。
+## Raw read 指令 (進階功能)
+你可以送一個命令到MCS並設置過濾器來讀回。  
+使用方式:&nbsp;&nbsp; **_~+rr,filter1;filter2;fail filter;command_**  
+ex. _rr,following entity;playerID;No entity was found;execute run data get entity playerID get entity playerID_  
+_"following entity"_ 過濾條件1，  
+_"playerID"_ 與過濾條件2，兩者皆符合時就會傳回值。如果用不上時可以留空(用 ;;)。  
+_"No entity was found"_ 失敗條件，會立即失敗。  
+_"execute run data get entity playerID get entity playerID"_ MCS指令。  
+傳回錯誤值: **-1:** 沒有 **-4:** 失敗條件觸發 **-5:** 命令格式錯誤。
 
 ## 應用範例: MakeBridge.ps1 
 我們有一個叫做 "MakeBridge.ps1" 的 PowerShell 腳本，他能做到這些事:  
