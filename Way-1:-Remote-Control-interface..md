@@ -65,7 +65,7 @@ The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If 
 
 ## Raw read command (Advanced features)
 You can send a command to server and set a filter to read back.  
-The command use as it:&nbsp;&nbsp; **_password,rr,filter1;filter2;fail filter,command_**  
+The command use as it:&nbsp;&nbsp; **_password,rr,filter1;filter2;fail filter;command_**  
 ex. _rr,following entity;playerID;No entity was found;execute run data get entity playerID get entity playerID_  
 _"following entity"_ filter condition 1,  
 _"playerID"_ and filter condition 2, combine 1 & 2 will get return value. If not use, leave it is OK (use ;;).  
