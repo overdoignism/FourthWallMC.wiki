@@ -69,7 +69,7 @@ The command use as it:&nbsp;&nbsp; **_password,rr,filter1;filter2;fail filter;co
 ex. _rr,following entity;playerID;No entity was found;execute run data get entity playerID get entity playerID_  
 _"following entity"_ filter condition 1,  
 _"playerID"_ and filter condition 2, combine 1 & 2 will get return value. If not use, leave it is OK (use ;;).  
-_"No entity was found"_ fail condition, Return fail immediately. (Return -4)  
+_"No entity was found"_ fail condition (priority), Return fail immediately. (Return -4)  
 _"execute run data get entity playerID get entity playerID"_ the command send to MCS.  
 Error return value: **-1:** Not found. **-2:** Busy **-3:** Pass or error **-4:** Fail immediately **-5:** Command format bad. 
 
