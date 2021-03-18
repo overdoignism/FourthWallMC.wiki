@@ -32,7 +32,7 @@ The format looks like this: _**password,cm,start**_
 **kill** - Force MCS stop. Don't use it when normal.  
 
 ## 4WMC Wrapper state setting
-The format looks like this: _**password,ss,0,0,0,1**_  
+The format looks like this: _**password,ss,0;0;0;1**_  
 Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;  
 *note: If setting to 1 or 2, you can't go back via this command.  
 Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
@@ -56,12 +56,12 @@ You may use null string like 0,1,,1 to pass the setting you don't want to change
 **gt** - Get tickets. Only need the world name.  
 The format looks like this: _**password,gt,overworld**_  
 **gl/gb** - Get locate/locatebiome.  
-The format looks like this: _**password,gl,positioned 500 100 500,the_nether,bastion_remnant**_  
+The format looks like this: _**password,gl,positioned 500 100 500;the_nether;bastion_remnant**_  
 Yes, there are 3 parts,  
 _"positioned 500 100 500"_ - Position. You may use "as playerID, please refer the Minecraft execute command.  
-_"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave null)  
+_"the_nether"_ - World name. You may leave it null if not use. (use ;; to leave null)  
 _"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
-The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If return "-1" or other value means command fault.
+The return value is a string like "5,~,-26;300" it's mean "x,y,z;distances". If return "-1" or other value means command fault.
 
 ## Raw read command (Advanced features)
 You can send a command to server and set a filter to read back.  
