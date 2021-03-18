@@ -22,12 +22,12 @@ The format is _**&#126;+gt,xxxx..**_ Get world information command.
 **gt** - Get tickets. Only need the world name.  
 The format looks like this: _**&#126;+gt,overworld**_  
 **gl/gb** - Get locate/locatebiome.  
-The format looks like this: _**&#126;+gl,positioned 500 100 500,the_nether,bastion_remnant**_  
+The format looks like this: _**&#126;+gl,positioned 500 100 500;the_nether;bastion_remnant**_  
 Yes, there are 3 parts,  
 _"positioned 500 100 500"_ - Position. You may use "as playerID, please refer the Minecraft execute command.  
-_"the_nether"_ - World name. You may leave it null if not use. (use ,, to leave null)  
+_"the_nether"_ - World name. You may leave it null if not use. (use ;; to leave null)  
 _"bastion_remnant"_ - what you finding. Please refer to Minecraft ID.  
-The return value is a string like "5,~,-26,300" it's mean "x,y,z,distances". If return "-1" or other value means command fault.
+The return value is a string like "5,~,-26;300" it's mean "x,y,z;distances". If return "-1" or other value means command fault.
 
 ## Raw read command (Advanced features)
 You can send a command to server and set a filter to read back.  
