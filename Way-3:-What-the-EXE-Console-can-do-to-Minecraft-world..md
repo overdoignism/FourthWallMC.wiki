@@ -8,7 +8,7 @@ Than, any text line form CMD console with prefix ~ (Tilde, U+007E) will become s
 ## Command list  
 **~xxxx..** - Send xxxx.. command to MCS.  
 **&#126;+gt(etc.);xxxx..** Get world information command.  
-**&#126;&#42;0,0,0** - 4WMC Wrapper state setting  
+**&#126;&#42;0;0;0** - 4WMC Wrapper state setting  
 Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;    
 Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
 Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
