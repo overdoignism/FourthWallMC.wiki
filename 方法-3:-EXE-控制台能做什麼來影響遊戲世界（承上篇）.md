@@ -6,8 +6,8 @@ setup > Management tab > EXE side... 請勾起來。
 
 ## 命令列表  
 **~xxxx..** - 送 xxxx.. 命令到 MCS。  
-**&#126;+gt(etc.),xxxx..** 取得世界資訊的指令    
-**&#126;&#42;0;0;0;0** - 4WMC Wrapper 狀態設定   
+**&#126;+gt(etc.);xxxx..** 取得世界資訊的指令    
+**&#126;&#42;0;0;0** - 4WMC Wrapper 狀態設定   
 第1位 - 設定遠端遙控介面 &nbsp;&nbsp;**0=正常&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;  
 第2位 - 設置 EXE flood way.&nbsp;&nbsp;**0=無&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
 第3位 - 設置 EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
@@ -23,12 +23,12 @@ setup > Management tab > EXE side... 請勾起來。
 _"positioned 500 100 500"_ - 座標。你也可以使用 "as playerID", 請參閱 Minecraft execute 指令。  
 _"the_nether"_ - 世界名。用不到時請留空。 (使用 ;; 來留空)  
 _"bastion_remnant"_ - 你尋找的目標。請參閱 Minecraft ID。  
-回傳值像是 "5,~,-26;300" ，代表 "x,y,z;距離"。 如果回傳 "-1" 或其他值代表命令失敗。
+回傳值像是 "5;~;-26;300" ，代表 "x;y;z;距離"。 如果回傳 "-1" 或其他值代表命令失敗。
 
 ## Raw read 指令 (進階功能)
 你可以送一個命令到MCS並設置過濾器來讀回。  
-使用方式:&nbsp;&nbsp; **_~+rr,filter1;filter2;fail filter;command_**  
-ex. _rr,following entity;playerID;No entity was found;execute run data get entity playerID get entity playerID_  
+使用方式:&nbsp;&nbsp; **_~+rr;filter1;filter2;fail filter;command_**  
+ex. _rr;following entity;playerID;No entity was found;execute run data get entity playerID get entity playerID_  
 _"following entity"_ 過濾條件1，  
 _"playerID"_ 與過濾條件2，兩者皆符合時就會傳回值。如果用不上時可以留空(用 ;;)。  
 _"No entity was found"_ 失敗條件(較優先)，會立即失敗。  
