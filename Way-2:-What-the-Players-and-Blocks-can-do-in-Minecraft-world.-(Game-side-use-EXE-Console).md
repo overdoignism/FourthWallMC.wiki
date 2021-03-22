@@ -11,19 +11,17 @@ We need setup first, go to setup > Management tab, set who has privilege. Use ; 
 ## How to  
 In game, player use /w to himself, and use command prefix.
 
-Example 1. **/w IamPlayer #dir**&nbsp;&nbsp;It will send 'dir' command to EXE console, and it will return whisper to IamPlayer.  
-Example 2. **/w IamPlayer $something**&nbsp;&nbsp;It will send 'something' to EXE console, and it will return broadcast in MCS.  
-Example 3. **/w IamPlayer &#42;1;;;**&nbsp;&nbsp;It will change 4WMC server statue into PASS mode.  
+Example 1. **/w IamPlayer #dir**&nbsp;&nbsp;It will send 'dir' command to EXE console, and it will return whisper to IamPlayer.    
+Example 2. **/w IamPlayer &#42;1;;**&nbsp;&nbsp;It will change 4WMC server statue into PASS mode.  
 
 ## Command list  
 **#** - Send message to EXE console, and change return default to whisper with sender.  
 **$** - Send message to EXE console, and change return default to broadcast in MCS.  
-**&#42;0;0;0;0** - 4WMC Wrapper state setting  
+**&#42;0;0;0** - 4WMC Wrapper state setting  
 Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;    
-Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
-Num 3 - set EXE Back mode.&nbsp;&nbsp;**0=whisper&nbsp;&nbsp;&nbsp;1=say**.  
-Num 4 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
-You may use null string like 0,1,,1 to pass the setting you don't want to change.
+Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**   
+Num 3 - set Burst mode&nbsp;&nbsp;**0=disable&nbsp;&nbsp;&nbsp;1=enable**.  
+You may use null string like 0;;1 to pass the setting you don't want to change.
 
 ## What is EXE flood way?
 If switch to MC←EXE, It's mean all of EXE output will be input to MCS,  
