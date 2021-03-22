@@ -25,14 +25,14 @@ Example 3. **5678;sy;Everyone hello**  It' use a password '5678', and say 'hello
 There are 2 simple settings, Port and Password, in setup > Management setting tab.
 
 ## Command list  
-The format looks like this: _**password,cm,start**_  
+The format looks like this: _**password;cm;start**_  
 **start** - Start MCS.  
 **backup** - Backup MCS. It's need MCS stopped.  
 **info1** - Get the server state.  
 **kill** - Force MCS stop. Don't use it when normal.  
 
 ## 4WMC Wrapper state setting
-The format looks like this: _**password,ss,0;0;1**_  
+The format looks like this: _**password;ss;0;0;1**_  
 Num 1 - set Remote Control Interface.&nbsp;&nbsp;**0=noraml&nbsp;&nbsp;&nbsp;1=PASS&nbsp;&nbsp;&nbsp;2=BUSY**&nbsp;&nbsp;&nbsp;  
 *note: If setting to 1 or 2, you can't go back via this command.  
 Num 2 - set EXE flood way.&nbsp;&nbsp;**0=none&nbsp;&nbsp;&nbsp;1=MC←EXE&nbsp;&nbsp;&nbsp;2=MC→EXE**  
