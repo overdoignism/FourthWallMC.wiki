@@ -26,6 +26,8 @@ If you have any doubts, please refer to: **[Link](https://stackoverflow.com/ques
 Windows 7 x64 or higher, with .NET framework 4.6 installed.  
 Please reserve 300MB RAM above for 4WMC.
 
+
+
 ## Begin to use
 
 1. You need a workable Minecraft server (Abbreviated below MCS) first, 4WMC is NOT a one-click software or lazy tool. 
@@ -35,6 +37,11 @@ For example, assume it's your MCS launch command:  Java(A) -Xmx1024M -Xms1024M(B
 Use Browse button to find (A) and (D), fill (B) into JVM launch parameter, fill (E) into MC server launch parameter. (C) is unneeded.  
 (BTW, Because 4WMC replaced the original Console, so 'nogui' should not use until everything is OK.)  
 4. After save, you can try start the MCS. That's all beginning.
+
+# **Import**
+**This page will be a lot modify in the future.**  
+**Some new updates are not put on, but this page is too simple to easy use.**  
+**We are finding ways to fix.**
 
 ## Status  
 
