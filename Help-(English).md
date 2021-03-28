@@ -27,29 +27,15 @@ This video is suitable for 4WMC basic settings, and an application example of sc
 
 # Advancement use
 **About 4WMC GUI, trivia, Call in game world**  
-Please refer to：[https://tinyurl.com/t8274ktc （Google Slides）](https://tinyurl.com/t8274ktc)
+Please refer to [https://tinyurl.com/t8274ktc （Google Slides）](https://tinyurl.com/t8274ktc)
 
-## How to use
+# In-depth exploration: Script & API 
+**About Script & API of 4WMC**  
+Please refer to [https://tinyurl.com/kpm7pt8h （Google Slides）](https://tinyurl.com/kpm7pt8h)
 
-The window of wall - Ways to in and out Minecraft world.  
-### [Way 1: Remote Control interface.](https://github.com/overdoignism/FourthWallMC/wiki/Way-1:-Remote-Control-interface.)  
-### [Way 2: What the Players and Blocks can do in Minecraft world.](https://github.com/overdoignism/FourthWallMC/wiki/Way-2:-What-the-Players-and-Blocks-can-do-in-Minecraft-world.-(Game-side-use-CMD-Console))  
-### [Way 3: What the CMD Console can do to Minecraft world. (Following the previous stage)](https://github.com/overdoignism/FourthWallMC/wiki/Way-3:-What-the-CMD-Console-can-do-to-Minecraft-world.)  
-### [Way 4: Use Serial port.](https://github.com/overdoignism/FourthWallMC/wiki/Way-4:-Use-Serial-port.)
+# Using serial port
+[Brief description](https://github.com/overdoignism/FourthWallMC/wiki/Use-Serial-port.)
 
-## Others and trivia
-
-1. setup > Backup tab, so simple, you're on your own please.
-2. Put a font file called 'FontToLoad.otf' with 4WMC, it will be load to console font. Recommend use monotype font.
-3. Maybe some function will be add-on in the future, like MCS fail alert, more auto functions etc.  
-4. Yes, I know, I know, it's dirty code, copy-paste code, bad paradigm code, VB.NET is shit, nonsense, blah blah,  
-sorry for that. Still thanks to google.
-5. The fully test is not done (when I wrote), but I really need take a rest and go back my MC world.  
-Until now I only got 3 diamonds in my MC life.  
-6. Mem means whole JVM usage, not MCS in JVM.  
-7. If you are using RCON, it's no conflict.
-
-## Report problem
+# Report problem
 
 If it has bug, You may send an e-mail to [me](overdoingism@gmail.com).  
-(But don't ask any 'how to' , please.)
