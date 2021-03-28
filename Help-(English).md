@@ -3,58 +3,31 @@
 Thanks for using FourthWallMC (Abbreviated below 4WMC), it's a Minecraft Server wrapper, not plugin/mod/crack.  
 As the name, like the 4th wall, but it has window.
 
-## About and claim  
-
+# Basic information
+### About and claim  
 It's an open source software, licensed with LGPL V3. Developed by [**overdoingism Lab.**](https://overdoingism.blogspot.com/p/blog-page.html)  
 Author HAS NO ANY RESPONSIBILITY AND WARRANTY for your using result.  
 English is not my native language, if something wrong, sorry for that.
-
-## Concept
-
+### Concept
 4WMC redirected the stdout, so everyone can write some simple script/code to interactive with Minecraft via 4WMC.  
 ( C/C++, Java, Python, Perl, .NET framework(C#/VB.NET/PowerShell), even VB script...)
-
-## Before Start
-
-We have some sample script wrote in PowerShell, if you need actual use it, need the right to access.
-Please download the 'FirstTime.bat' and run it with admin privileges, you should get "CurrentUser RemoteSigned".
-
+### Before Start
+We have some sample script wrote in PowerShell, if you need actual use it, need the right to access.  
+Please download the 'FirstTime.bat' and run it with admin privileges, you should get "CurrentUser RemoteSigned".  
 If you have any doubts, please refer to: **[Link](https://stackoverflow.com/questions/10635/why-are-my-powershell-scripts-not-running)**
-
 ## Basic system requirements
-
 Windows 7 x64 or higher, with .NET framework 4.6 installed.  
 Please reserve 300MB RAM above for 4WMC.
 
+# Begin to use & First sample
+[https://www.youtube.com/watch?v=CgPuH8Cqnyw](https://www.youtube.com/watch?v=CgPuH8Cqnyw) 
+This video is suitable for 4WMC basic settings, and an application example of scheduled backup.  
+(English subtitle is available.)
+**[Related files](https://github.com/overdoignism/FourthWallMC/tree/main/BIN)**
 
-
-## Begin to use
-
-1. You need a workable Minecraft server (Abbreviated below MCS) first, 4WMC is NOT a one-click software or lazy tool. 
-2. Copy the executable files into a folder where you want place. (Make a sub folder under server folder is recommended.)
-3. Run, and click Help & About, Check Agree, than click setup. Fill the setting in first tab.  
-For example, assume it's your MCS launch command:  Java(A) -Xmx1024M -Xms1024M(B) -jar(C) server.jar(D) nogui(E)  
-Use Browse button to find (A) and (D), fill (B) into JVM launch parameter, fill (E) into MC server launch parameter. (C) is unneeded.  
-(BTW, Because 4WMC replaced the original Console, so 'nogui' should not use until everything is OK.)  
-4. After save, you can try start the MCS. That's all beginning.
-
-# **Import**
-**This page will be a lot modify in the future.**  
-**Some new updates are not put on, but this page is too simple to easy use.**  
-**We are finding ways to fix.**
-
-## Status  
-
-4WMC has 5 class status. They are:
-
-1. **MCS status.** They were **ON, BUSY, OFF**. Not difficult to understand.
-2. **Remote Control Server (RCS) status**. They were **ON, OFF, ERROR, BUSY, PASS**  
-ON, OFF, ERROR - ON mean connectable.  
-BUSY - MCS busy, or manually busy.  
-PASS - Tell the scheduled task canceled at this time.  
-3. **CMD flood way mode.** There are 2 way, MC→CMD or MC←CMD. Explained later.
-4. **CMD Back mode.** When MC←CMD, using MCS command say or whisper. Explained later.  
-5. **Burst mode.** It will cancel to show up messages, creating speed will be significantly increased.
+# Advancement use
+**About 4WMC GUI, trivia, Call in game world**  
+Please refer：[https://tinyurl.com/t8274ktc （Google Slides）](https://tinyurl.com/t8274ktc)
 
 ## How to use
 
