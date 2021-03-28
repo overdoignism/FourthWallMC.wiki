@@ -23,11 +23,11 @@ Please reserve 300MB RAM above for 4WMC.
 [https://www.youtube.com/watch?v=CgPuH8Cqnyw](https://www.youtube.com/watch?v=CgPuH8Cqnyw)  
 This video is suitable for 4WMC basic settings, and an application example of scheduled backup.  
 (English subtitle is available.)  
-**[Related files](https://github.com/overdoignism/FourthWallMC/tree/main/BIN)**
+**[Related files Here](https://github.com/overdoignism/FourthWallMC/tree/main/BIN)**
 
 # Advancement use
 **About 4WMC GUI, trivia, Call in game world**  
-Please refer：[https://tinyurl.com/t8274ktc （Google Slides）](https://tinyurl.com/t8274ktc)
+Please refer to：[https://tinyurl.com/t8274ktc （Google Slides）](https://tinyurl.com/t8274ktc)
 
 ## How to use
 
