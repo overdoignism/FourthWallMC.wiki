@@ -1,6 +1,6 @@
 # Help 
 
-Thanks for using FourthWallMC (Abbreviated below 4WMC), it's a Minecraft Server wrapper, not plugin/mod/crack.  
+Thanks for using FourthWallMC (Abbreviated below 4WMC), it's a Minecraft Server wrapper, not plugin/mod/data pack/crack.  
 As the name, like the 4th wall, but it has window.
 
 # Basic information
