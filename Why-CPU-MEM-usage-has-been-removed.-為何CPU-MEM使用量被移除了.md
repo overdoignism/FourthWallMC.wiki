@@ -25,7 +25,7 @@ MC是一個JAVA虛擬機程式，所以我只能看見虛擬機的用量，而�
 如果你有這方面的需求，我們建議採用更專業的工具來監視MC的資源耗用。
 
 # Why do we remove the CPU and RAM usage indicators:
-Because it is not accurate, and there is no meaning.
+**Because it is not accurate, and there is no meaning.**
 
 ## CPU:
 MC is a single-thread based program, multi-threaded execution only secondary, it can not effectively use all cores of CPU.  
