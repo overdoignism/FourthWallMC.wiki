@@ -4,7 +4,7 @@
 **因為不準確，且沒有意義。**
 
 ## CPU：
-MC是一個單緒執行為主的程式，在這樣的前提下，無法有效的利用全部的CPU核心。  
+MC是一個單緒執行為主的程式，多緒執行只是輔助，在這樣的前提下，無法有效的利用全部的CPU核心。  
 這意味著早在CPU滿載之前，系統就會開始發生卡頓。  
 CPU核心數量越多，這樣的現象將越明顯。  
 若使用了插件或模組就更難判斷，而這幾乎是沒有基準可言。  
@@ -28,7 +28,7 @@ MC是一個JAVA虛擬機程式，所以我只能看見虛擬機的用量，而�
 Because it is not accurate, and there is no meaning.
 
 ## CPU:
-MC is a single-thread based program, it can not effectively use multi-cores of CPU.  
+MC is a single-thread based program, multi-threaded execution only secondary, it can not effectively use all cores of CPU.  
 This means the system could start lagging in low CPU usage.  
 The more CPU cores are here, the more obvious this phenomenon.  
 If you are using the plug-ins or modules, it is more difficult to determine, almost no benchmark.
