@@ -19,7 +19,7 @@ MC是一個JAVA虛擬機程式，所以我只能看見虛擬機的用量，而�
 ## 結論：
 既然這些指標沒有意義，那麼這些指標會帶來以下問題：  
 1. 不必要的資源開銷、增加程式碼複雜度與維護困難。  
-2. 低階系統指令，會降低相容性、平台可移植性。  
+2. 低階系統指令，會降低相容性、平台可移植性。他們確實造成了ㄧ些隨機性的奇怪問題。  
 
 所以我們最終決定，移除這些數值顯示。  
 如果你有這方面的需求，我們建議採用更專業的工具來監視MC的資源耗用。
@@ -43,7 +43,7 @@ If you want to observe the actual value, please do not use the NoGUI parameters 
 ## Conclusion:
 These indicators not only have meaningless, but also bring the following disadvantages:  
 1. Unnecessary resource overhead, increase program code complexity and maintenance difficulties.  
-2. The low-level system instructions, will reduce the reliability, and the program portability.  
+2. The low-level system instructions, will reduce the reliability, and the program portability. It actually caused some random strange problems.  
 
 So finally we decided to remove these indicators.
 If you have this kind of requirement, we recommend using a more professional tool to monitor the resource consumption of the MC. 
