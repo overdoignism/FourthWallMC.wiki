@@ -1,8 +1,8 @@
 # 為何我們移除了CPU與RAM的使用量顯示：
-因為不準確，且沒有意義。
+**因為不準確，且沒有意義。**
 
 ## CPU：
-MC是一個單緒執行為主的程式，在這樣的前提下，不可能有效的利用全部的CPU核心。  
+MC是一個單緒執行為主的程式，在這樣的前提下，無法有效的利用全部的CPU核心。  
 這意味著早在CPU滿載之前，系統就會開始發生卡頓。  
 CPU核心數量越多，這樣的現象將越明顯。  
 若使用了插件或模組就更難判斷，而這幾乎是沒有基準可言。  
@@ -16,9 +16,10 @@ MC是一個JAVA虛擬機程式，所以我只能看見虛擬機的用量，而�
 
 ## 結論：
 既然這些指標沒有意義，那麼這些指標會帶來以下問題：  
-1. 不必要的資源開銷  
-2. 低階系統指令，會降低相容性、可移植性。  
-所以我們最終決定，移除這些指示。  
+1. 不必要的資源開銷、增加程式碼複雜度與維護困難。  
+2. 低階系統指令，會降低相容性、平台可移植性。  
+
+所以我們最終決定，移除這些數值顯示。  
 如果你有這方面的需求，我們建議採用更專業的工具來監視MC的資源耗用。
 
 # Why do we remove the CPU and RAM usage indicators:
@@ -39,7 +40,7 @@ If you want to observe the actual value, please do not use the NoGUI parameters 
 
 ## Conclusion:
 These indicators not only have meaningless, but also bring the following disadvantages:  
-1. Unnecessary resource overhead.  
+1. Unnecessary resource overhead, increase program code complexity and maintenance difficulties.  
 2. The low-level system instructions, will reduce the reliability, and the program portability.  
 
 So finally we decided to remove these indicators.
