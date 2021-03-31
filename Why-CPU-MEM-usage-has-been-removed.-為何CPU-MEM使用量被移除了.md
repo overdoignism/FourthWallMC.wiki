@@ -14,7 +14,7 @@ MC是一個JAVA虛擬機程式，所以我只能看見虛擬機的用量，而�
 然而我們一般都會固定虛擬機的記憶體使用量，來最佳化系統性能。  
 在這種狀況下，你只會看到一個變動幅度不大的數值。  
 
-如果你想要觀察實際值，請不要使用NoGUI參數，並直接透過MC內建的控制台來觀察，這是最佳方式。
+如果你想要觀察實際值，請不要使用NoGUI參數，並直接透過MC內建的GUI控制台來觀察，這是最佳方式。
 
 ## 結論：
 既然這些指標沒有意義，那麼這些指標會帶來以下問題：  
@@ -38,7 +38,7 @@ The MC is a Java virtual machine program, so I can only see the total usage amou
 Especially, we usually set the memory usage of the virtual machine to optimize system performance.  
 In this case, you will only see a value of a small change.  
 
-If you want to observe the actual value, please do not use the NoGUI parameters and observe directly through the console of MC, this is the best way. 
+If you want to observe the actual value, please do not use the NoGUI parameters and observe directly through the GUI console of MC, this is the best way. 
 
 ## Conclusion:
 These indicators not only have meaningless, but also bring the following disadvantages:  
