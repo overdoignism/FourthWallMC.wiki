@@ -19,11 +19,9 @@ If you have any doubts, please refer to: **[Link](https://stackoverflow.com/ques
 Windows 7 x64 or higher, with .NET framework 4.6 installed.  
 Please reserve 300MB RAM above for 4WMC.
 
-# Begin to use & First sample
-[https://www.youtube.com/watch?v=CgPuH8Cqnyw](https://www.youtube.com/watch?v=CgPuH8Cqnyw)  
-This video is suitable for 4WMC basic settings, and an application example of scheduled backup.  
-(English subtitle is available.)  
-**[Related files Here](https://github.com/overdoignism/FourthWallMC/tree/main/BIN)**  
+# Begin to use & script sample:
+The Basic settings and sample: [https://youtu.be/p6zz-tltkIM](https://youtu.be/p6zz-tltkIM)  
+This video is suitable for 4WMC basic settings, and examples.  
 **[The FAQ](https://tinyurl.com/s7t7cbny)**
 
 # Advancement use
