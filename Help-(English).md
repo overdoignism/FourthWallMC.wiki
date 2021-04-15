@@ -20,8 +20,15 @@ Windows 7 x64 or higher, with .NET framework 4.6 installed.
 Please reserve 300MB RAM above for 4WMC.
 
 # Begin to use & script sample:
-The Basic settings and sample: [https://youtu.be/p6zz-tltkIM](https://youtu.be/p6zz-tltkIM)  
+ 
+**= The Basic settings and sample =**  
+[https://youtu.be/p6zz-tltkIM](https://youtu.be/p6zz-tltkIM)  
 This video is suitable for 4WMC basic settings, and examples.  
+    
+**= The Scheduled backup sample =**  
+[https://youtu.be/CgPuH8Cqnyw](https://youtu.be/CgPuH8Cqnyw)  
+This video is an early version 4WMC, but the script has no different.  
+    
 **[The FAQ](https://tinyurl.com/s7t7cbny)**
 
 # Advancement use
