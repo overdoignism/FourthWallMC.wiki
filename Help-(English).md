@@ -29,7 +29,7 @@ This video is suitable for 4WMC basic settings, and examples.
 [https://youtu.be/CgPuH8Cqnyw](https://youtu.be/CgPuH8Cqnyw)  
 This video is an early version 4WMC, but the script has no different.  
     
-**[The FAQ](https://tinyurl.com/s7t7cbny)**
+**[Also please refer to the FAQ](https://tinyurl.com/s7t7cbny)**
 
 # Advancement use
 **About 4WMC GUI, trivia, Call in game world**  
