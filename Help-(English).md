@@ -10,7 +10,9 @@ Author HAS NO ANY RESPONSIBILITY AND WARRANTY for your using result.
 English is not my native language, if something wrong, sorry for that.
 ### Concept
 4WMC redirected the stdout, so everyone can write some simple script/code to interactive with Minecraft via 4WMC.  
-( C/C++, Java, Python, Perl, .NET framework(C#/VB.NET/PowerShell), even VB script...)
+( C/C++, Java, Python, Perl, .NET framework(C#/VB.NET/PowerShell), even VB script...)  
+And, we have 4WMC Worker plugin for assist now.  
+
 ### Before Start
 We have some sample script wrote in PowerShell, if you need actual use it, need the right to access.  
 Please download the 'FirstTime.bat' and run it with admin privileges, you should get "CurrentUser RemoteSigned".  
@@ -37,7 +39,9 @@ Please refer to [https://tinyurl.com/t8274ktc （Google Slides）](https://tinyu
 
 # In-depth exploration: Script & API 
 **About Script & API of 4WMC**  
-Please refer to [https://tinyurl.com/kpm7pt8h （Google Slides）](https://tinyurl.com/kpm7pt8h)
+Please refer to [https://tinyurl.com/kpm7pt8h （Google Slides）](https://tinyurl.com/kpm7pt8h)  
+**About 4WMC Worker API**  
+Please refer to [https://tinyurl.com/26pdw86m （Google Slides）](https://tinyurl.com/26pdw86m)  
 
 # Using serial port
 [Brief description](https://github.com/overdoignism/FourthWallMC/wiki/Use-Serial-port.)
