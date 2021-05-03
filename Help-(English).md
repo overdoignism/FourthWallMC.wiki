@@ -48,4 +48,5 @@ Please refer to [https://tinyurl.com/26pdw86m （Google Slides）](https://tinyu
 
 # Report problem
 
-If it has bug, You may send an e-mail to [me](overdoingism@gmail.com).  
+If it has bug, You may send an e-mail to [me](overdoingism@gmail.com),  
+Or ask in "pull requests" page.
